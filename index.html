@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy birthday, Sultana</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1233;--navy2:#16225a;--gold:#ffd54a;--cream:#f7f1e1;--ink:#16225a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--navy);color:var(--cream);font:20px/1.5 'Patrick Hand',cursive;text-align:center;overflow-x:hidden}
+section{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 16px;gap:20px;position:relative}
+h1,h2{font-family:Caveat,cursive;line-height:1.1;color:var(--gold)}h1{font-size:3.4rem}h2{font-size:2.5rem}
+#top{background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='120'%3E%3Cg fill='%23ffd54a'%3E%3Cpath d='M30 20l3 8 8 1-6 5 2 8-7-5-7 5 2-8-6-5 8-1z' opacity='.8'/%3E%3Cpath d='M110 80l2 6 6 1-5 4 2 6-5-4-5 4 2-6-5-4 6-1z' opacity='.55'/%3E%3Ccircle cx='100' cy='25' r='1.6'/%3E%3Ccircle cx='60' cy='95' r='1.4'/%3E%3Ccircle cx='140' cy='50' r='1.2'/%3E%3C/g%3E%3C/svg%3E");animation:slide 20s linear infinite}
+@keyframes slide{to{background-position:160px 120px}}
+.moon{position:absolute;top:30px;right:28px;width:50px;height:50px;border-radius:50%;box-shadow:-13px 5px 0 0 #fff4c8,-13px 5px 24px 2px #fff4c855;animation:bob 4s ease-in-out infinite alternate}
+.note{background:var(--cream);color:var(--ink);padding:32px 22px;max-width:380px;width:100%;box-shadow:0 8px 24px #0008;border-radius:6px 14px 5px 12px;position:relative;animation:swing 4s ease-in-out infinite alternate}
+@keyframes swing{from{rotate:-1.5deg}to{rotate:1.5deg}}
+.note h1{color:var(--navy2)}
+.cd{font:700 1.5rem Caveat,cursive;color:var(--navy2)}
+.seal{width:70px;margin:-66px auto 8px;display:block;filter:drop-shadow(0 3px 4px #0007);animation:beat 1.6s infinite}
+@keyframes beat{15%,45%{scale:1.15}30%{scale:1}}
+button,a.btn{font:700 1.35rem Caveat,cursive;background:var(--gold);color:var(--navy);border:0;border-radius:40px;padding:8px 28px;cursor:pointer;text-decoration:none}
+.cake{position:relative;width:240px;height:200px;direction:ltr;animation:bob 2s ease-in-out infinite alternate}
+@keyframes bob{to{translate:0 -8px}}
+.tier{position:absolute;left:0;right:0;bottom:0;height:80px;background:#c9c2ff;border-radius:14px}
+.tier.t{left:35px;right:35px;bottom:74px;height:60px;background:#e6e1ff}
+.tier::before{content:"";position:absolute;inset:0 0 auto;height:18px;background:#fff;border-radius:14px 14px 20px 20px}
+.c{position:absolute;bottom:132px;width:10px;height:40px;border-radius:3px;background:repeating-linear-gradient(45deg,var(--gold) 0 5px,#fff 5px 10px)}
+.f{position:absolute;top:-22px;left:-2px;width:14px;height:21px;background:#ffb300;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;box-shadow:0 0 14px #ffd54a;animation:fl .5s infinite alternate}
+.out .f{animation:none;opacity:0;transform:translateY(-30px) scale(1.8);transition:1s}
+@keyframes fl{to{transform:scale(.85,1.12) rotate(5deg)}}
+#sky{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;max-width:340px}
+.s{background:none;padding:0;color:var(--gold);font-size:5rem;line-height:1;font-family:serif;text-shadow:0 0 18px #ffd54a88;animation:tw 2s ease-in-out infinite alternate}
+.s:nth-child(even){translate:0 18px}
+.s:nth-child(3n){animation-delay:-.7s}.s:nth-child(3n+1){animation-delay:-1.3s}
+@keyframes tw{to{scale:1.15;opacity:.7}}
+.s.on{color:#fff;animation:spin .8s}
+@keyframes spin{50%{scale:1.6}to{rotate:360deg}}
+#wish{min-height:4em;max-width:320px;font-size:1.25rem}
+#cmsg{min-height:3.4em;max-width:320px;color:var(--gold);font-size:1.2rem}
+.ow{background:var(--navy2);border:1px solid #ffd54a55;border-radius:14px;padding:12px 18px;max-width:360px;width:100%;text-align:start}
+.ow summary{cursor:pointer;font:700 1.35rem Caveat,cursive;color:var(--gold)}
+.ow p{margin-top:8px}.ow[open]{box-shadow:0 0 22px #ffd54a33}
+.env{position:relative;width:min(320px,88vw);height:210px;padding:0;border-radius:10px;background:linear-gradient(32deg,#24357f 49.6%,#0000 50%),linear-gradient(-32deg,#1d2c6e 49.6%,#0000 50%),#2a3c8f;box-shadow:0 12px 30px #000a;border:2px solid #ffd54a55}
+.flap{position:absolute;inset:0 0 auto;height:120px;background:#33479e;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:.8s}
+.wax{position:absolute;left:calc(50% - 30px);top:88px;width:60px;height:60px;border-radius:50%;background:var(--gold);color:var(--navy);font:32px/60px serif;box-shadow:0 0 18px #ffd54a99;transition:.4s;animation:beat 1.6s infinite}
+.to{position:absolute;bottom:16px;left:0;right:0;color:var(--gold);font:1.4rem Caveat,cursive}
+.open .flap{transform:rotateX(180deg)}.open .wax{opacity:0}
+.letter{text-align:start;font:1.3rem/32px 'Patrick Hand',cursive;max-width:400px;padding:32px 24px;background:repeating-linear-gradient(#0000 0 31px,#16225a1f 31px 32px),var(--cream)}
+.letter p{margin-bottom:32px;opacity:0;translate:0 14px;transition:.8s;transition-delay:calc(var(--i)*.6s)}
+.letter.show p{opacity:1;translate:0}
+.rec{position:relative;width:min(290px,85vw);aspect-ratio:1.1;margin-right:30px;direction:ltr}
+.disc{position:absolute;width:88%;aspect-ratio:1;right:-30px;top:5%;border-radius:50%;background:radial-gradient(circle,var(--gold) 0 16%,#111 17%,#333 30%,#111 32%,#2c2c2c 50%,#0a0a0a 70%);animation:turn 6s linear infinite}
+.disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(#0000,#fff4,#0000 20%,#0000 50%,#fff4,#0000 70%)}
+.playing .disc{animation-duration:1.8s}
+@keyframes turn{to{rotate:360deg}}
+.sleeve{position:absolute;inset:0 12% 0 0;background:var(--cream);color:var(--ink);box-shadow:2px 4px 14px #0008;display:flex;align-items:center;padding:18px;font:700 1.8rem/1.25 Caveat,cursive}
+.shoot{position:fixed;left:-12vw;z-index:8;width:130px;height:3px;padding:14px 0;background:linear-gradient(90deg,#0000,#fff) content-box;filter:drop-shadow(0 0 6px #fff);cursor:pointer;rotate:25deg;animation:shoot 2.4s linear forwards}
+@keyframes shoot{to{translate:120vw 56vw}}
+.toast{position:fixed;bottom:28px;left:50%;translate:-50% 0;z-index:20;background:var(--gold);color:var(--navy);padding:8px 22px;border-radius:30px;font:700 1.2rem Caveat,cursive;width:max-content;max-width:90vw}
+.bit{position:fixed;z-index:9;pointer-events:none;color:var(--gold)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section id="top">
+  <div class="moon"></div>
+  <div class="note">
+    <svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#ffd54a"/><path d="M50 14l10 25 27 2-21 17 7 26-23-15-23 15 7-26-21-17 27-2z" fill="#16225a"/></svg>
+    <h1>Happy birthday, Sultana</h1>
+    <p>7 Rajab, your day.<br>A little sky, made just for you.<br>Scroll down, there’s cake.</p>
+    <p class="cd" id="cd"></p>
+  </div>
+</section>
+
+<section>
+  <h2 id="ct">Make a wish and blow</h2>
+  <div class="cake" id="cake">
+    <div class="tier"></div><div class="tier t"></div>
+    <i class="c" style="left:70px"><b class="f"></b></i><i class="c" style="left:115px"><b class="f"></b></i><i class="c" style="left:160px"><b class="f"></b></i>
+  </div>
+  <button id="blow">Blow the candles</button>
+</section>
+
+<section id="stars" hidden>
+  <h2>Wishes for you</h2>
+  <p>Tap each star.</p>
+  <div id="sky"></div>
+  <p id="wish" aria-live="polite">You were always meant to shine.</p>
+</section>
+
+<section>
+  <h2>Your own constellation</h2>
+  <p>Tap the seven stars in order.</p>
+  <svg id="cons" viewBox="0 0 300 240" width="100%" style="max-width:340px"></svg>
+  <p id="cmsg" aria-live="polite"></p>
+</section>
+
+<section>
+  <h2>Open when…</h2>
+  <details class="ow"><summary>Open when you feel tired</summary><p>Rest is not giving up. Even the sky has to go dark before the stars can be seen. Take your time, the world can wait a little.</p></details>
+  <details class="ow"><summary>Open when you doubt yourself</summary><p>You are braver and brighter than the voice in your head admits. Look back at everything you have already carried. That was you.</p></details>
+  <details class="ow"><summary>Open when you miss someone</summary><p>Distance never dims a star. It only makes the light take longer to arrive. Whoever you miss is under the same sky tonight.</p></details>
+  <details class="ow"><summary>Open when you need a smile</summary><p>Remember the last time you laughed until your tummy hurt? Go and find that feeling again today.</p></details>
+</section>
+
+<section>
+  <h2 id="eh">A letter for you</h2>
+  <button class="env" id="env" aria-label="Open your letter"><span class="flap"></span><span class="wax">★</span><span class="to">To Sultana</span></button>
+  <p id="hint">Tap to open it.</p>
+  <div class="note letter" hidden>
+    <p style="--i:0">Dear Sultana,</p>
+    <p style="--i:1">Some people arrive in your life the way the first star arrives at dusk. You never catch the exact moment. You only look up one evening and realise the sky has been brighter for a while, and that it was them all along.</p>
+    <p style="--i:2">That is how I think of you.</p>
+    <p style="--i:3">In the stories I love most, there is always one character who carries a small lantern through the dark and never makes a speech about it. She simply stays lit, and the others find their way home by her. Whenever I imagine a person like that, I picture you.</p>
+    <p style="--i:4">So tonight I hope the world is kind enough to look up and see you the way I do. I hope the nights ahead are soft and the mornings forgiving. I hope every door you knock on opens, and that the ones which stay shut were never yours to begin with. And on the evenings when everything feels heavy, I hope you remember that stars don’t shine in spite of the dark. They shine because of it, and so do you.</p>
+    <p style="--i:5">Happy birthday, Sultana. Keep shining. The sky would be so much emptier without you.</p>
+    <p style="--i:6">Always,<br>Birdy ✦</p>
+  </div>
+</section>
+
+<section>
+  <div class="rec"><div class="disc"></div><div class="sleeve">Even on the rainy days, you’re my sunshine.</div></div>
+  <a class="btn" href="https://www.youtube.com/results?search_query=Rihanna+Umbrella+official+video" target="_blank" rel="noopener">Play the song</a>
+  <p>Umbrella, by Rihanna</p>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function bit(ch,x,y,dx,dy,ms,color){
+  if(calm)return;
+  const e=document.createElement('span');
+  e.className='bit';e.textContent=ch;
+  e.style.cssText=`left:${x}px;top:${y}px;font-size:${12+Math.random()*18}px`;
+  if(color)e.style.color=color;
+  document.body.append(e);
+  e.animate([{transform:'none',opacity:1},{transform:`translate(${dx}px,${dy}px) rotate(${dx*3}deg)`,opacity:0}],{duration:ms,easing:'ease-out'}).onfinish=()=>e.remove();
+}
+setInterval(()=>bit('\u2605',Math.random()*(innerWidth-30),-20,Math.random()*120-60,innerHeight+40,6000),600);
+function party(){
+  for(let i=0;i<80;i++)bit(['\u2605','\u2726','\u25cf','\u2736'][i%4],innerWidth/2,innerHeight/2,(Math.random()-.5)*innerWidth,(Math.random()-.5)*innerHeight,1800,['#ffd54a','#ffffff','#9fb4ff','#ffb300'][i%4]);
+}
+function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.append(e);setTimeout(()=>e.remove(),3200)}
+addEventListener('pointerdown',e=>{for(let i=0;i<5;i++)bit('\u2726',e.clientX,e.clientY,Math.random()*90-45,-Math.random()*90,900)});
+function shoot(){
+  if(calm)return;
+  const s=document.createElement('div');s.className='shoot';s.style.top=(4+Math.random()*30)+'vh';s.title='Make a wish';
+  s.onclick=()=>{toast('Shooting star! Your wish is on its way \u2726');party();s.remove()};
+  s.onanimationend=()=>s.remove();document.body.append(s);
+}
+setTimeout(shoot,3000);setInterval(shoot,12000);
+// countdown to 7 Rajab (Hijri 7/7)
+try{
+  const f=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'numeric'}),n=new Date();
+  for(let i=0;i<400;i++){
+    const p=Object.fromEntries(f.formatToParts(new Date(n.getFullYear(),n.getMonth(),n.getDate()+i,12)).map(x=>[x.type,x.value]));
+    if(p.day==='7'&&p.month==='7'){
+      $('cd').textContent=i===0?'Today is your day! \u2726':i===1?'1 day until your day \u2726':i+' days until your day \u2726';
+      break;
+    }
+  }
+}catch(e){}
+$('blow').onclick=()=>{
+  $('cake').classList.add('out');party();
+  $('ct').textContent='Yay! Happy birthday!';
+  $('blow').hidden=true;$('stars').hidden=false;
+  setTimeout(()=>$('stars').scrollIntoView({behavior:'smooth'}),1400);
+};
+['Nights so full of stars you forget every worry.','Health, calm and a heart that feels light.','Every dream you quietly carry coming true.','Trips under skies you have never seen.','People who always show up for you.','Success that makes you proud of yourself.','A home that feels like peace.','Courage for big things, joy in small ones.','Luck that follows you everywhere.'].forEach(w=>{
+  const b=document.createElement('button');
+  b.className='s';b.textContent='\u2605';b.setAttribute('aria-label','Open a wish');
+  b.onclick=()=>{$('wish').textContent=w;b.classList.add('on')};
+  $('sky').append(b);
+});
+(function(){
+  const NS='http://www.w3.org/2000/svg',svg=$('cons'),P=[[35,60],[85,100],[135,80],[180,125],[215,185],[265,150],[250,65]],AR='1234567';
+  const L=document.createElementNS(NS,'g');svg.append(L);let nx=0;
+  const mk=(n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);return e};
+  P.forEach(([x,y],i)=>{
+    const g=mk('g',{style:'cursor:pointer'});
+    const dot=mk('circle',{cx:x,cy:y,r:6,fill:'#ffd54a'});
+    const t=mk('text',{x:x,y:y-14,fill:'#fff','font-size':14,'text-anchor':'middle','pointer-events':'none'});t.textContent=AR[i];
+    g.append(mk('circle',{cx:x,cy:y,r:20,fill:'transparent','pointer-events':'all'}),dot,t);
+    g.onclick=()=>{
+      if(i!==nx)return;
+      if(i)L.append(mk('line',{x1:P[i-1][0],y1:P[i-1][1],x2:x,y2:y,stroke:'#ffd54a','stroke-width':2.5}));
+      dot.setAttribute('r',10);nx++;
+      if(nx===7){$('cmsg').textContent='Constellation Sultana. Only visible to those who love her \u2726';party()}
+    };
+    svg.append(g);
+  });
+})();
+$('env').onclick=()=>{
+  $('env').classList.add('open');
+  setTimeout(()=>{
+    $('env').hidden=$('hint').hidden=$('eh').hidden=true;
+    const l=document.querySelector('.letter');
+    l.hidden=false;
+    requestAnimationFrame(()=>requestAnimationFrame(()=>l.classList.add('show')));
+  },calm?0:900);
+};
+document.querySelector('a.btn').addEventListener('click',()=>document.querySelector('.rec').classList.add('playing'));
+</script>
+</body>
+</html>
